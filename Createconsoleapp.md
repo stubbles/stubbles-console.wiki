@@ -8,7 +8,7 @@ When in the root directory of your project and Stubbles Console is installed, si
 
 First it will ask you for the full qualified name of the Console app class to create. Type it into the prompt and confirm with enter. There is no need to escape the namespace separator. Second, it will ask you for the name of the command line script which should be created. Type it's name into the prompt and confirm with enter.
 
-After the script run you will find three new files in your application:
+Once the script finishes you will find three new files in your application:
 
 * a class in _src/main/php_ with the class name you entered, extending the `net\stubbles\console\ConsoleApp` class.
 * a script in the _bin_ folder with the name you typed in second.
