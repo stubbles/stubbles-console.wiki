@@ -8,7 +8,7 @@ Welcome to the stubbles-console wiki!
 * [[Upgrades]] Upgrade guide
 
 ## Creating a Console app
-* [[CreateConsoleApp]] createConsoleApp script
+* [[CreateConsoleApp]] How to create a command line app
 * [[ConsoleAppClass]] ConsoleApp class
 * [[BindingModules]] Provided binding modules
 * [[ConsoleAppArguments]] Parsing command line arguments
