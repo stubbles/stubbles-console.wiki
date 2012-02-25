@@ -9,3 +9,15 @@ For details about the IoC part check the docs about [Apps in Stubbles Core](http
 
 For an example of how a Console app class might look like check [ConsoleAppCreator](https://github.com/stubbles/stubbles-console/blob/master/src/main/php/org/stubbles/console/scripts/creator/ConsoleAppCreator.php), the Console app class behind the `createConsoleApp` script.
 
+## Exit codes
+
+The Console app class' `run()` method should return a proper exit code. It should be 0 if the run was successful, and a non-zero exit code in case an error occurred.
+
+It is recommended to use exit code between 21 and 255 for errors. Exit codes 1 to 20 are reserved by Stubbles Console and should not be used, whereas the upper limit of 255 is a restriction by some operating systems.
+
+### Reserved exit codes
+
+* 1 Returned when `stubcli` was called without the necessary option _-c_.
+* 2 Returned when `stubcli` was called with option _-c_ but it had not value.
+* 3 Returned when `stubcli` was called but the console app class given with option _-c_ was not found.
+* 20 Returned when an uncatched exception occurred during the run of the console app class.
