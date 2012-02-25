@@ -31,7 +31,7 @@ To get a proper parsing for this example the arguments binding module must be co
         ->withOptions('fn:d:')
         ->withLongOptions(array('other:', 'verbose'))
 
-For more details about the grammar for the options check PHP's manual on [getop()](http://php.net/getopt).
+For more details about the grammar for the options check PHP's manual on [getopt()](http://php.net/getopt).
 
 If arguments are parsed like this they become available for injection with the following names:
 
