@@ -11,10 +11,10 @@ First it will ask you for the full qualified name of the Console app class to cr
 After the script run you will find three new files in your application:
 
 * a class in _src/main/php_ with the class name you entered, extending the `net\stubbles\console\ConsoleApp` class.
-* a script named after what you typed in second in the _bin_ folder.
+* a script in the _bin_ folder with the name you typed in second.
 * a unit test for the app class in _src/test/php_ with the class name you entered.
 
-At this point the app class, the script and the unit test are already fully functional - they they can be run but of course will do nothing.
+At this point the app class, the script and the unit test are already fully functional - they can be run but of course will do nothing.
 
 From this point you can start and extend the generated class and unit test with the functionality you want to implement.
 
