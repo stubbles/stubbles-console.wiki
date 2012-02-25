@@ -8,13 +8,17 @@ In the _requirements_ section, add the following dependency:
 
 with _$VERSION_ being one of the versions available at [Packagist](http://packagist.org/packages/stubbles/console).
 
+Please note that this will automatically install Stubbles Core as well.
+
 In the _scripts_ section, add the following scripts:
 
     "post-install-cmd": "org\\stubbles\\scripts\\ComposerScripts::postInstall",
     "post-update-cmd": "org\\stubbles\\scripts\\ComposerScripts::postUpdate"
 
-Run Composer to get Stubbles Core:
+Run Composer to get Stubbles Console:
 
     php composer.phar install
 
 After that you should find a file `bootstrap.php` and a directory `cache` in your application root. You should set your SCM to ignore both. You should include this file before loading any Stubbles classes.
+
+
