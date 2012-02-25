@@ -8,8 +8,6 @@ In the _requirements_ section, add the following dependency:
 
 with _$VERSION_ being one of the versions available at [Packagist](http://packagist.org/packages/stubbles/console).
 
-Please note that this will automatically install Stubbles Core as well.
-
 In the _scripts_ section, add the following scripts:
 
     "post-install-cmd": "org\\stubbles\\scripts\\ComposerScripts::postInstall",
