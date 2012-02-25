@@ -1,6 +1,6 @@
 # Provided binding modules
 
-When compiling the list of binding modules in the `__bindings()` method of your console app class, you can make use of two binding modules provided by Stubbles Console:
+When compiling the list of binding modules in the `__bindings()` method of your console app class, you can make use of two binding modules provided by Stubbles Console. The `net\stubbles\console\ConsoleApp` class which your own Console app class should extend provides two static helper methods to create those binding modules:
 
 ## createConsoleBindingModule()
 
