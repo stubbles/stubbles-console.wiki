@@ -4,7 +4,7 @@ Most times a command line app needs arguments to be passed by the caller of the 
 
 ## Without special parsing
 
-By default all arguments given via command line are made available as an array or as single values. Suppose the command line call was `./exampleScript foo bar baz` then the following values will be available for injection:
+By default all arguments given via command line are made available as an array and as single values. Suppose the command line call was `./exampleScript foo bar baz` then the following values will be available for injection:
 
 * `@Named('argv')`: the whole array of input values: `array('foo', 'bar', 'baz')`.
 * `@Named('argv.0')`: the first value that is not the name of the called script, in this case _foo_.
