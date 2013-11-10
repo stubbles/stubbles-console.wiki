@@ -5,7 +5,6 @@ Welcome to the stubbles-console wiki!
 ## Introduction
 * [[Requirements]] Requirements for Stubbles Console
 * [[Installation]] Installation guide
-* [[Upgrades]] Upgrade guide
 
 ## Creating a Console app
 * [[CreateConsoleApp]] How to create a command line app
