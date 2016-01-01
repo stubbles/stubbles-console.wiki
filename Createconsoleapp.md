@@ -10,7 +10,7 @@ First it will ask you for the full qualified name of the Console app class to cr
 
 Once the script finishes you will find three new files in your application:
 
-* a class in _src/main/php_ with the class name you entered, extending the `net\stubbles\console\ConsoleApp` class.
+* a class in _src/main/php_ with the class name you entered, extending the `stubbles\console\ConsoleApp` class.
 * a script in the _bin_ folder with the name you typed in second.
 * a unit test for the app class in _src/test/php_ with the class name you entered.
 
