@@ -29,8 +29,14 @@ Write message to stdout.
 ## `writeLine($bytes)`
 Write a line to stdout.
 
+## `writeEmptyLine()`
+Write an empty line to stdout.
+
 ## `writeError($bytes)`
 Write error message to stderr.
 
 ## `writeErrorLine($bytes)`
 Write an error message line to stderr.
+
+## `writeEmptyErrorLine()`
+Write an empty error message line to stderr.
