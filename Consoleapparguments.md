@@ -11,13 +11,13 @@ By default all arguments given via command line are made available as an array a
 * `@Named('argv.1')`: the second value that is not the name of the called script, in this case _bar_.
 * `@Named('argv.2')`: the third value that is not the name of the called script, in this case _baz_.
 
-Requesting a value that was not passed, e.g. `@Named('argv.3')` in this example, will result in a `net\stubbles\ioc\BindingException`.
+Requesting a value that was not passed, e.g. `@Named('argv.3')` in this example, will result in a `stubbles\ioc\BindingException`.
 
 ## With special parsing
 
 In some cases you need more sophisticated argument parsing. This is also possible:
 
-    self::createArgumentsBindingModule()
+    self::argumentParser()
         ->withOptions($options)
         ->withLongOptions(array $options)
 
@@ -27,7 +27,7 @@ Using this we can parse arguments like this:
 
 To get a proper parsing for this example the arguments binding module must be configured as follows:
 
-    self::createArgumentsBindingModule()
+    self::argumentParser()
         ->withOptions('fn:d:')
         ->withLongOptions(array('other:', 'verbose'))
 
@@ -44,4 +44,4 @@ If arguments are parsed like this they become available for injection with the f
 
 Any value being `false` is due to the fact that PHP's `getopt()` function sets the values for arguments without values to `false`.
 
-Requesting a value that was not passed, e.g. `@Named('argv.invalid')` in this example, will result in a `net\stubbles\ioc\BindingException`.
+Requesting a value that was not passed, e.g. `@Named('argv.invalid')` in this example, will result in a `stubbles\ioc\BindingException`.
