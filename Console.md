@@ -1,11 +1,11 @@
 # Reading from and writing to command line
 
-Sometimes there are situations when you need to read from and to write to command line at the same time. That's where `net\stubbles\console\Console` comes into play. It provides a facade to stdin input stream, stdout and stderr output streams so you have a direct dependency to one class only instead of three. The class provides methods to read and write:
+Sometimes there are situations when you need to read from and to write to command line at the same time. That's where `stubbles\console\Console` comes into play. It provides a facade to stdin input stream, stdout and stderr output streams so you have a direct dependency to one class only instead of three. The class provides methods to read and write:
 
 ## `prompt($message, $paramErrors = null)`
 _Available since release 2.1.0._
 
-Writes a message to stdout and returns a value reader similar to [reading request parameters](https://github.com/stubbles/stubbles-input/wiki/ReadingRequestParameters). In case you need access to error messages that may happen during value validation you need to supply `net\stubbles\input\ParamErrors`, errors will be accumulated therein under the param name stdin.
+Writes a message to stdout and returns a value reader similar to [reading request parameters](https://github.com/stubbles/stubbles-input/wiki/ReadingRequestParameters). In case you need access to error messages that may happen during value validation you need to supply `stubbles\input\ParamErrors`, errors will be accumulated therein under the param name stdin.
 
 ## `readValue($paramErrors = null)`
 _Available since release 2.1.0._
