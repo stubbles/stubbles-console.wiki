@@ -7,8 +7,9 @@ Having all code required in an app in an app class has a huge advantage: you can
      */
     public function canCreateInstance()
     {
-        $this->assertInstanceOf('example\\app\\MyConsoleApp',
-                                {CLASS}::create(\net\stubbles\Bootstrap::getRootPath())
+        $this->assertInstanceOf(
+                'example\\app\\MyConsoleApp',
+                {CLASS}::create(new Rootpath())
         );
     }
 
@@ -16,9 +17,8 @@ This test makes sure that all dependencies are bound and that an instance of the
 
 ## Tests for apps created with `createConsoleApp`
 
-The unit test created with `createConsoleApp` will already provide three tests:
+The unit test created with `createConsoleApp` will already provide two tests:
 
-* One test to make sure the constructor of the app class has an `@Inject` annotation.
 * A test that makes sure that the `run()` method returns with exit code 0 after a successful run.
 * And finally a test that makes sure that an instance of the app can be created (see above for how this looks like).
 
